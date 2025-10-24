@@ -304,7 +304,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Benito Farina**
 - Email: benitofarina5@gmail.com
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@BenitoFar](https://github.com/BenitoFar)
 
 ## 🙏 Acknowledgments
 
