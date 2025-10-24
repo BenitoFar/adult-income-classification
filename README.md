@@ -105,8 +105,6 @@ poetry shell
 
 ## 📖 Usage
 
-## 📖 Usage
-
 ### Complete Workflow
 
 **Step 1: Download Dataset**
