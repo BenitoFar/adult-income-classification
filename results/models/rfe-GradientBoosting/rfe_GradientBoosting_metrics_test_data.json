@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.8587767279960219,
+  "balanced_accuracy": 0.7766861135053945,
+  "sensitivity": 0.6131824234354194,
+  "specificity": 0.9401898035753696,
+  "precision": 0.7726510067114094,
+  "f1": 0.6837416481069042,
+  "roc_auc": 0.9184214323519497,
+  "prc_auc": 0.812799000749425,
+  "roc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-GradientBoosting/rfe_GradientBoosting_roc.png",
+  "prc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-GradientBoosting/rfe_GradientBoosting_prc.png",
+  "best_params": {
+    "selector__n_features_to_select": 20,
+    "clf__n_estimators": 100,
+    "clf__max_depth": 3,
+    "clf__learning_rate": 0.2
+  },
+  "selector_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "workclass_Private",
+    "workclass_Self-emp-not-inc",
+    "education_Bachelors",
+    "marital-status_Married-civ-spouse",
+    "marital-status_Never-married",
+    "occupation_Craft-repair",
+    "occupation_Exec-managerial",
+    "occupation_Prof-specialty",
+    "relationship_Husband",
+    "relationship_Not-in-family",
+    "relationship_Wife",
+    "race_White",
+    "sex_Female",
+    "native-country_United-States"
+  ],
+  "selector_method": "rfe",
+  "model_name": "GradientBoosting"
+}

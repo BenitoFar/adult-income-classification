@@ -1,0 +1,41 @@
+{
+  "accuracy": 0.8426984916293718,
+  "balanced_accuracy": 0.7468437580908087,
+  "sensitivity": 0.5559254327563249,
+  "specificity": 0.9377620834252924,
+  "precision": 0.747538048343778,
+  "f1": 0.6376479572355861,
+  "roc_auc": 0.8950234381818871,
+  "prc_auc": 0.7564755965130495,
+  "roc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-SVM/rfe_SVM_roc.png",
+  "prc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-SVM/rfe_SVM_prc.png",
+  "best_params": {
+    "selector__n_features_to_select": 20,
+    "clf__kernel": "linear",
+    "clf__C": 0.1
+  },
+  "selector_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "workclass_Private",
+    "workclass_Self-emp-not-inc",
+    "education_Bachelors",
+    "marital-status_Married-civ-spouse",
+    "marital-status_Never-married",
+    "occupation_Craft-repair",
+    "occupation_Exec-managerial",
+    "occupation_Prof-specialty",
+    "relationship_Husband",
+    "relationship_Not-in-family",
+    "relationship_Wife",
+    "race_White",
+    "sex_Female",
+    "native-country_United-States"
+  ],
+  "selector_method": "rfe",
+  "model_name": "SVM"
+}

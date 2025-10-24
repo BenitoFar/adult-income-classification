@@ -1,0 +1,37 @@
+# Core Data Science Libraries
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+plotly
+skrebate
+# Gradient Boosting
+xgboost
+
+# Bayesian Optimization
+optuna
+scikit-optimize
+
+# Code Quality Tools
+flake8
+mypy
+isort
+radon
+
+# Model Deployment
+joblib
+fastapi
+uvicorn
+pyyaml
+
+# Model Interpretability
+shap
+
+# Optional: MkDocs for documentation
+mkdocs
+mkdocs-material
+
+# MLflow for experiment tracking and model management
+mlflow

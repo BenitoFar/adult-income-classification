@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.8377258412066965,
+  "balanced_accuracy": 0.7475389247794672,
+  "sensitivity": 0.5679094540612517,
+  "specificity": 0.9271683954976826,
+  "precision": 0.7210481825866442,
+  "f1": 0.6353817504655493,
+  "roc_auc": 0.8962487594705625,
+  "prc_auc": 0.7479272119379966,
+  "roc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/pca-RandomForest/pca_RandomForest_roc.png",
+  "prc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/pca-RandomForest/pca_RandomForest_prc.png",
+  "best_params": {
+    "selector__n_components": 10,
+    "clf__n_estimators": 200,
+    "clf__min_samples_split": 5,
+    "clf__max_depth": 10
+  },
+  "selector_features": [
+    "PC1",
+    "PC2",
+    "PC3",
+    "PC4",
+    "PC5",
+    "PC6",
+    "PC7",
+    "PC8",
+    "PC9",
+    "PC10"
+  ],
+  "selector_method": "pca",
+  "model_name": "RandomForest"
+}

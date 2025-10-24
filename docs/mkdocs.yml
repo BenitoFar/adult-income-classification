@@ -1,0 +1,10 @@
+site_name: Benito-Farina-TestDataScience-1
+nav:
+  - Home: index.md
+  - Project Structure: structure.md
+  - Usage: usage.md
+  - API Reference: api.md
+  - Notebooks: notebooks.md
+  - Reports: reports.md
+theme:
+  name: material

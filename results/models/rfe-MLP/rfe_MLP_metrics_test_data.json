@@ -1,0 +1,39 @@
+{
+  "accuracy": 0.8443560417702636,
+  "balanced_accuracy": 0.7592967340537049,
+  "sensitivity": 0.5898801597869507,
+  "specificity": 0.9287133083204591,
+  "precision": 0.7328370554177006,
+  "f1": 0.6536333456289192,
+  "roc_auc": 0.9027301492514506,
+  "prc_auc": 0.771646654927722,
+  "roc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-MLP/rfe_MLP_roc.png",
+  "prc_curve_path": "/mnt/nfs/home/bfarina/scripts/capex/test_1_classification/Exercise-1/results/models/rfe-MLP/rfe_MLP_prc.png",
+  "best_params": {
+    "selector__n_features_to_select": 15,
+    "clf__hidden_layer_sizes": [
+      50
+    ],
+    "clf__alpha": 0.1,
+    "clf__activation": "relu"
+  },
+  "selector_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "workclass_Private",
+    "education_Bachelors",
+    "marital-status_Married-civ-spouse",
+    "marital-status_Never-married",
+    "occupation_Exec-managerial",
+    "occupation_Prof-specialty",
+    "relationship_Husband",
+    "relationship_Wife",
+    "race_White"
+  ],
+  "selector_method": "rfe",
+  "model_name": "MLP"
+}

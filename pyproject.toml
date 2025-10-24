@@ -1,0 +1,36 @@
+
+[tool.poetry]
+name = "adult-income-classification"
+version = "1.0.0"
+description = "End-to-end machine learning project for income classification using census data. Features MLflow tracking, FastAPI deployment, and comprehensive model evaluation."
+authors = ["Benito Farina <benitofarina5@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/yourusername/adult-income-classification"
+keywords = ["machine-learning", "classification", "mlflow", "fastapi", "data-science"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "*"
+numpy = "*"
+scikit-learn = "*"
+matplotlib = "*"
+seaborn = "*"
+jupyter = "*"
+plotly = "*"
+joblib = "*"
+fastapi = "*"
+uvicorn = "*"
+mkdocs = "*"
+mkdocs-material = "*"
+shap = "*"
+
+[tool.poetry.dev-dependencies]
+flake8 = "*"
+mypy = "*"
+isort = "*"
+radon = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
